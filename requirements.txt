@@ -1,0 +1,18 @@
+# 核心依赖
+numpy
+pandas
+scikit-learn
+PyYAML
+matplotlib
+torch
+transformers
+sentence-transformers
+gradio
+
+# 文档生成（可选）
+python-docx
+pypandoc-binary
+
+# 可选（当前未使用，可用其替代自实现）
+# jieba      # 中文分词（当前用字符二元组替代）
+# rank-bm25  # BM25（当前自实现）

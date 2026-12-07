@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+outputs/
+data/processed/
+.venv/
+venv/
+
+# 真实数据集（大，不提交，用 python download.py 重新下载）
+data/raw/afqmc/
+data/raw/lcqmc/
+
+# 运行时产物
+.gradio/
+~$*
